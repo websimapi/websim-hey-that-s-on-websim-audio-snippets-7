@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HEY! That's on Websim! — Audio Snippets</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="wrap">
+    <h1>HEY! That's on Websim!</h1>
+    <p class="sub">A set of quick voice stingers in different styles. Click to play, or press 1–9, 0 to trigger.</p>
+    <div class="actions">
+      <button id="btn-random" class="btn">Shuffle Play ▶︎</button>
+      <button id="btn-stop" class="btn ghost">Stop ⏹</button>
+      <button id="btn-outro-jump" class="btn ghost">Build Outro ▶︎</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="grid" class="grid" aria-label="Audio variations">
+      <!-- populated by script -->
+    </section>
+
+    <!-- Outro builder -->
+    <section id="outro-tool" aria-label="Outro builder">
+      <div class="outro-row">
+        <label class="outro-field">
+          <span class="outro-label">Video</span>
+          <input type="file" id="outro-video" accept="video/*">
+        </label>
+        <label class="outro-field">
+          <span class="outro-label">End Image</span>
+          <input type="file" id="outro-image" accept="image/*">
+        </label>
+      </div>
+      <div class="outro-row">
+        <label class="outro-field wide">
+          <span class="outro-label">“HEY! That's on Websim!” Voice</span>
+          <select id="outro-audio"></select>
+        </label>
+      </div>
+      <div class="outro-row outro-actions">
+        <button id="outro-render" class="btn">Build Outro Video</button>
+        <a id="outro-download" class="btn ghost" href="#" download="websim_outro.webm" hidden>Download Rendered Video</a>
+      </div>
+      <p class="tiny" id="outro-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="wrap tiny">
+    <p>Tip: Hover to preview. Click to play. Use the labeled keys to trigger.</p>
+  </footer>
+  <div id="voices-overlay" aria-hidden="true">
+    <img src="voices_collage.png" alt="Collage of voices saying 'That's On Websim!'" />
+  </div>
+  <script type="module" src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
